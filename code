@@ -1,1 +1,2 @@
-echo $env:DB_PASSWORD
+Remove-Item Env:DB_PASSWORD, Env:DB_USER, Env:DB_NAME, Env:DB_HOST, Env:DB_PORT, Env:SECRET_KEY -ErrorAction SilentlyContinue
+python manage.py migrate
