@@ -1,1 +1,1 @@
-python -c "import pymysql; pymysql.connect(host='127.0.0.1', user='newsletter_user', password='Luay@2026', database='newsletter_db', port=3306); print('CONNECTED')"
+echo $env:DB_PASSWORD
