@@ -1,2 +1,1 @@
-SHOW CREATE DATABASE newsletter_db;
-SHOW GRANTS FOR 'newsletter_user'@'localhost';
+python manage.py load_dummy_data --reset
