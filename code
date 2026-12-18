@@ -1,1 +1,2 @@
-python manage.py createsuperuser
+SHOW CREATE DATABASE newsletter_db;
+SHOW GRANTS FOR 'newsletter_user'@'localhost';
